@@ -10,6 +10,7 @@ font-size = 14
 
 # Window appearance
 background-opacity = 0.7
+background-opacity-cells = true # make the background all the cells according to the ghostty
 
 # Optional: cursor style
 cursor-style = block
